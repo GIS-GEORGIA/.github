@@ -1,65 +1,57 @@
-<div align="center">
+<p align="center">
+  <img src="https://raw.githubusercontent.com/GIS-GEORGIA/.github/main/profile/banner.svg" alt="GIS GEORGIA — რუკები, გეოდატა და ღია კოდი საქართველოსთვის" width="100%">
+</p>
 
-# GIS GEORGIA 🇬🇪
+<p align="center">
+  <b><a href="https://gis-georgia.github.io/gis-georgia-site/">ვებსაიტი</a></b> ·
+  <a href="https://qgis.ge/">qgis.ge</a> ·
+  <a href="https://t.me/GIS_GEO">Telegram</a> ·
+  <a href="http://bit.ly/2W2rYjC">Facebook ჯგუფი</a> ·
+  <a href="http://bit.ly/2PxEGFl">YouTube</a>
+</p>
 
-**Open Source GIS საზოგადოება საქართველოში**
+**GIS GEORGIA** 2014 წლიდან აერთიანებს გეოინფორმატიკით დაინტერესებულ ადამიანებს: საზოგადოება, სასწავლო მასალები, QGIS პლაგინები და ღია პროექტები.
 
-[![Website](https://img.shields.io/badge/Website-gisgeo-blue?style=flat-square&logo=google-chrome)](https://sites.google.com/view/gisgeo/)
-[![Email](https://img.shields.io/badge/Email-aigroegsig@gmail.com-red?style=flat-square&logo=gmail)](mailto:aigroegsig@gmail.com)
-[![GitHub followers](https://img.shields.io/github/followers/GIS-GEORGIA?style=flat-square&logo=github)](https://github.com/GIS-GEORGIA)
+*An open-source GIS community in Georgia: learning materials, QGIS plugins, web maps and tools.*
 
-</div>
+## 🧩 QGIS პლაგინები და ხელსაწყოები
 
----
+| პროექტი | რას აკეთებს |
+|---|---|
+| [qgis-plugins-repo](https://github.com/GIS-GEORGIA/qgis-plugins-repo) | QGIS პლაგინების ჩვენი რეპოზიტორია · [plugins.qgis.ge](https://plugins.qgis.ge/) |
+| [qgis-geogit](https://github.com/GIS-GEORGIA/qgis-geogit) | პროექტის ვერსიების კონტროლი, რუკების შედარება, GeoPackage-ის შერწყმა |
+| [qgis-mcp](https://github.com/GIS-GEORGIA/qgis-mcp) | QGIS-ის მართვა Claude Code-ით |
+| [pyqgis-devbridge](https://github.com/GIS-GEORGIA/pyqgis-devbridge) | PyQGIS-ის სამუშაო გარემო და debugging VS Code / PyCharm-ში |
+| [postgis-manager](https://github.com/GIS-GEORGIA/postgis-manager) | PostGIS-ის მართვა: პლაგინი და ცალკე პროგრამა · [pg.qgis.ge](https://pg.qgis.ge/) |
+| [qgis-plugin-downloader](https://github.com/GIS-GEORGIA/qgis-plugin-downloader) | ყველა QGIS პლაგინის ჩამოტვირთვა ერთ საქაღალდეში |
+| [file-inspector](https://github.com/GIS-GEORGIA/file-inspector) | ფაილის ტიპის ამოცნობა შიგთავსით და არა გაფართოებით |
+| [gis-toolkit](https://github.com/GIS-GEORGIA/gis-toolkit) | ნაკვეთის ძებნა და კოორდინატების ამოღება |
+| [gis-stack](https://github.com/GIS-GEORGIA/gis-stack) | GIS სერვერის აწყობა: PostGIS, GeoServer, QGIS Server, MapProxy |
 
-## ჩვენ შესახებ
+## 🌍 ვებ-აპები — გახსენი და გამოიყენე
 
-**GIS GEORGIA** არის ღია კოდის GIS რესურსი, რომელიც ფოკუსირებულია საქართველოს გეოსივრცულ მონაცემებსა და ინსტრუმენტებზე.
+| აპი | რას აკეთებს | კოდი |
+|---|---|---|
+| [parcelv.qgis.ge](https://parcelv.qgis.ge/) | ნაკვეთის წვეროების კოორდინატები და DXF ექსპორტი | [parcel-vertices](https://github.com/GIS-GEORGIA/parcel-vertices) |
+| [level.qgis.ge](https://level.qgis.ge/) | ნიველირის კალკულატორი | [niveliri](https://github.com/GIS-GEORGIA/niveliri) |
+| [lawquiz.qgis.ge](https://lawquiz.qgis.ge/) | კანონების ქვიზი ამზომველებისთვის | [surveyor-law-quiz](https://github.com/GIS-GEORGIA/surveyor-law-quiz) |
+| [car.qgis.ge](https://car.qgis.ge/) | საქართველოს ავტოგზების რუკა და საგზაო ჯარიმების ცნობარი | [car](https://github.com/GIS-GEORGIA/car) |
+| [lpg.qgis.ge](https://lpg.qgis.ge/) | საწვავის ხარჯის კალკულატორი და დღევანდელი ფასები | [Fuel_calculator](https://github.com/GIS-GEORGIA/Fuel_calculator) |
+| [meteo.qgis.ge](http://meteo.qgis.ge/) | ამინდის პროგნოზი რამდენიმე მოდელით | [amindi](https://github.com/GIS-GEORGIA/amindi) |
+| [ivertubani.qgis.ge](http://ivertubani.qgis.ge/) | ივერთუბნის ინტერაქტიული რუკა | [ivertubani_flutter_app](https://github.com/GIS-GEORGIA/ivertubani_flutter_app) |
+| [GeoFruct](https://agrohub-omega.vercel.app/) | ქართველი ხილის მწარმოებლების პლატფორმა | [agrohub](https://github.com/GIS-GEORGIA/agrohub) |
 
-- 🗺️ **ვებ-რუკები** — ინტერაქტიული გეოვიზუალიზაცია Leaflet და MapLibre-ზე
-- 📦 **QGIS პლაგინები** — ქართული მომხმარებლებისთვის მორგებული ინსტრუმენტები
-- 📊 **ღია მონაცემები** — საქართველოს გეოსივრცული მონაცემები ღია ლიცენზიით
-- 🐍 **სკრიპტები** — Python და JavaScript გეოდამუშავებისთვის
-- 🎓 **განათლება** — GIS სწავლება და კარტოგრაფია
+## 🎓 სწავლა
 
----
+- **[osdoc.qgis.ge](https://osdoc.qgis.ge/)** — სახელმძღვანელოები
+- **[QGIS კურსები](https://gis-georgia.github.io/gis-georgia-site/courses.html)** — საბაზო კურსი (10 სესია), PyQGIS, ვიდეოჩანაწერები
+- **[fiber.qgis.ge](https://fiber.qgis.ge/)** — ოპტიკური ქსელების პლაგინ FiberQ-ის ქართული თარგმანი და სასწავლო ბაზა
+- **[postgis-docker-starter](https://github.com/GIS-GEORGIA/postgis-docker-starter)** — PostGIS Docker-ით, სასწავლოდ
 
-## ტექნოლოგიები
+## 🤝 შემოგვიერთდი
 
-![QGIS](https://img.shields.io/badge/QGIS-589632?style=flat-square&logo=qgis&logoColor=white)
-![PostGIS](https://img.shields.io/badge/PostGIS-336791?style=flat-square&logo=postgresql&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Leaflet](https://img.shields.io/badge/Leaflet-199900?style=flat-square&logo=leaflet&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![OpenStreetMap](https://img.shields.io/badge/OpenStreetMap-7EBC6F?style=flat-square&logo=openstreetmap&logoColor=white)
+[Telegram ჩატი](https://t.me/GIS_GEO) · [Telegram არხი](http://bit.ly/2E4HeCu) · [Facebook გვერდი](http://bit.ly/2HfKw7N) · [Facebook ჯგუფი](http://bit.ly/2W2rYjC) · [LinkedIn გვერდი](https://bit.ly/3bffU2z) · [LinkedIn ჯგუფი](http://bit.ly/2vTdfZH) · [Instagram](https://www.instagram.com/gis_georgia/) · [YouTube](http://bit.ly/2PxEGFl)
 
----
+იდეა ან ხარვეზი? გახსენი Issue შესაბამის რეპოში ან მოგვწერე: [aigroegsig@gmail.com](mailto:aigroegsig@gmail.com)
 
-## პროექტები
-
-| პროექტი | აღწერა | ტექნოლოგია |
-|---------|---------|------------|
-| [qgis-plugins-repo](https://github.com/GIS-GEORGIA/qgis-plugins-repo) | QGIS პლაგინების რეპოზიტორია | Python |
-| [gca-website](https://github.com/GIS-GEORGIA/gca-website) | საქართველოს კარტოგრაფთა ასოციაცია | TypeScript |
-| [postgis-docker-starter](https://github.com/GIS-GEORGIA/postgis-docker-starter) | PostGIS სტარტერი Docker-ით | PostgreSQL |
-| [agrohub](https://github.com/GIS-GEORGIA/agrohub) | GeoFruct — ქართული ხილის მწარმოებლები | TypeScript |
-| [Auto-Map](https://github.com/GIS-GEORGIA/Auto-Map) | ავტომობილის მარშრუტის რუკა | HTML/JS |
-
----
-
-## წვლილი
-
-გვაინტერესებს საქართველოში GIS-ის განვითარება. თუ გსურს მონაწილეობა:
-
-1. 🍴 Fork გააკეთე რომელიმე პროექტს
-2. 🐛 Issue გახსენი — ბაგი ან იდეა
-3. 📧 მოგვწერე [aigroegsig@gmail.com](mailto:aigroegsig@gmail.com)
-
----
-
-<div align="center">
-
-*საქართველო · კარტოგრაფია · ღია კოდი*
-
-</div>
+❤️ [მხარი დაგვიჭირე](https://gis-georgia.github.io/gis-georgia-site/support.html)
